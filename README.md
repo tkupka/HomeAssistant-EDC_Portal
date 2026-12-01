@@ -1,5 +1,7 @@
 # HomeAssistant-EDC_Portal
-Stažení dat z EDC Portálu do Home Assistant. Projekt je inspirován projektem [EdcReportAnalyzer](https://ondrejkarlik.github.io/EdcDataAnalyzer/dist/EdcReportAnalyzer.html)
+![Logo](/images/logo_banner.png )
+Stažení dat ze sdílení elelktřiny z EDC Portálu do Home Assistant.
+Projekt je inspirován projektem [EdcReportAnalyzer](https://ondrejkarlik.github.io/EdcDataAnalyzer/dist/EdcReportAnalyzer.html)
 
 Data se kalkulují pro tyto intervaly:
 * `15m` - 15 minut

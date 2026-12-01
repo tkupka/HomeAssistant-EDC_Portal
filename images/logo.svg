@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Logo EDC Portál</title>
+  <desc id="desc">Tři datové toky proudící ze zdroje EDC do rostoucího grafu na tmavě zeleném zaobleném čtverci.</desc>
+
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B5C46"/>
+      <stop offset="0.55" stop-color="#124233"/>
+      <stop offset="1" stop-color="#0A2A23"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#6FE0FF"/>
+      <stop offset="1" stop-color="#17A9E6"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#8DEDC4"/>
+      <stop offset="1" stop-color="#3FBF8E"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFA9A6"/>
+      <stop offset="1" stop-color="#EF4F4D"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4FD4FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#1287C4" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="barMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FE0B4" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2E9C72" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="barCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8C89" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D23F3D" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="ribbonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="sparkGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="plateClip">
+      <rect x="32" y="32" width="960" height="960" rx="230"/>
+    </clipPath>
+  </defs>
+
+  <!-- plate -->
+  <rect x="32" y="32" width="960" height="960" rx="230" fill="url(#plate)"/>
+  <rect x="36" y="36" width="952" height="952" rx="226" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="4"/>
+
+  <!-- EDC watermark -->
+  <text x="150" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="204" font-weight="800" letter-spacing="4"
+        fill="#8FC7AE" fill-opacity="0.16">EDC</text>
+
+  <!-- transmission pylon and grid lines: the shared electricity network in the background -->
+  <g clip-path="url(#plateClip)" fill="none" stroke="#9AD2BA" stroke-opacity="0.2" stroke-width="6" stroke-linecap="round">
+    <path d="M284 700 C480 770 700 786 1000 726"/>
+    <path d="M300 736 C500 806 720 816 1000 758"/>
+    <path d="M214 940 L248 706 M302 940 L268 706 M258 706 L258 650"/>
+    <path d="M232 700 L284 700 M216 736 L300 736"/>
+    <path d="M218 896 L298 854 M298 896 L218 854"/>
+    <path d="M222 854 L294 812 M294 854 L222 812"/>
+    <path d="M226 812 L290 770 M290 812 L226 770"/>
+    <path d="M232 770 L284 736 M284 770 L232 736"/>
+  </g>
+
+  <!-- background columns -->
+  <g>
+    <rect x="548" y="566" width="46" height="234" rx="23" fill="url(#barCyan)"/>
+    <rect x="614" y="486" width="46" height="314" rx="23" fill="url(#barMint)"/>
+    <rect x="680" y="406" width="46" height="394" rx="23" fill="url(#barCoral)"/>
+  </g>
+
+  <!-- ribbon glow -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="46" filter="url(#ribbonGlow)" opacity="0.55">
+    <path stroke="#38CFFF" d="M200 392 C330 402 430 742 520 772 C610 798 700 762 730 702 L746 672 L746 352"/>
+    <path stroke="#63DDB0" d="M196 508 C330 518 420 762 510 788 C610 814 700 782 750 722 L812 692 L812 252"/>
+    <path stroke="#FF7F7C" d="M192 624 C330 634 410 778 505 802 C600 822 700 802 770 747 L878 717 L878 177"/>
+  </g>
+
+  <!-- ribbons: plate-coloured cut stroke separates each band, like the shading in the raster -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#0B2C24" stroke-width="58" d="M200 392 C340 400 450 700 530 728 C615 758 700 728 734 668 L752 640 L752 352"/>
+    <path stroke="url(#cyan)" stroke-width="44" d="M200 392 C340 400 450 700 530 728 C615 758 700 728 734 668 L752 640 L752 352"/>
+    <path stroke="#0B2C24" stroke-width="58" d="M196 508 C334 516 442 764 522 790 C610 818 700 786 746 726 L812 694 L812 252"/>
+    <path stroke="url(#mint)" stroke-width="44" d="M196 508 C334 516 442 764 522 790 C610 818 700 786 746 726 L812 694 L812 252"/>
+    <path stroke="#0B2C24" stroke-width="58" d="M192 624 C330 634 428 806 516 828 C606 850 706 812 764 752 L878 716 L878 177"/>
+    <path stroke="url(#coral)" stroke-width="44" d="M192 624 C330 634 428 806 516 828 C606 850 706 812 764 752 L878 716 L878 177"/>
+  </g>
+
+  <!-- spark -->
+  <g stroke-linecap="round" filter="url(#sparkGlow)" opacity="0.85">
+    <path stroke="#7FE7FF" stroke-width="9" d="M878 132 L878 108"/>
+    <path stroke="#9BF0CC" stroke-width="9" d="M908 148 L926 130"/>
+    <path stroke="#FF9B98" stroke-width="9" d="M848 148 L830 130"/>
+    <path stroke="#7FE7FF" stroke-width="8" d="M914 172 L938 172"/>
+    <path stroke="#FF9B98" stroke-width="8" d="M842 172 L818 172"/>
+  </g>
+  <g stroke-linecap="round">
+    <path stroke="#CFF6FF" stroke-width="5" d="M878 130 L878 112"/>
+    <path stroke="#EAFFF6" stroke-width="5" d="M906 148 L920 134"/>
+    <path stroke="#FFE3E2" stroke-width="5" d="M850 148 L836 134"/>
+  </g>
+</svg>
